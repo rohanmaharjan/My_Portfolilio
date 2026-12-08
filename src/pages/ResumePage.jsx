@@ -1,5 +1,5 @@
 import React from "react";
-import "./resumePage.css";
+import "../styles/ResumePage.css";
 
 const ResumePage = () => {
   return (

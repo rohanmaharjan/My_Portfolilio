@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { useTheme } from "./ThemeContext";
-import "./navbar.css";
+import { useTheme } from "../pages/ThemeContext";
+import "../styles/Navbar.css";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faArrowLeft, faSun, faMoon } from "@fortawesome/free-solid-svg-icons";
 

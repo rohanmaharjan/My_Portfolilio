@@ -4,7 +4,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faPhone, faEnvelope, faMapMarkerAlt, faPaperPlane } from "@fortawesome/free-solid-svg-icons";
 import { faGithub, faLinkedin, faInstagram } from "@fortawesome/free-brands-svg-icons";
 
-import "./contact.css";
+import "../styles/Contact.css";
 
 const Contact = () => {
   const [status, setStatus] = useState("idle"); // idle | sending | sent | error

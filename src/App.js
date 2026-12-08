@@ -1,9 +1,9 @@
 import React from "react";
 import { Routes, Route, useLocation } from "react-router-dom";
 
-import Navbar from "./navbar";
-import MainSections from "./mainSections";
-import ResumePage from "./resumePage";
+import Navbar from "./components/NavbarPage";
+import MainSections from "./pages/MainSections";
+import ResumePage from "./pages/ResumePage";
 
 function App() {
   const location = useLocation();

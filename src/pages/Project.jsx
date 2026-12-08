@@ -1,9 +1,9 @@
 import React, { useState, useEffect } from "react";
-import vegScan from "./assets/vegscan/vegscan.png";
-import honeyPot from "./assets/honeypot/Honey.png";
-import dictionary from "./assets/dictionary/dictionary.png";
-import gymPic from "./assets/gym/gym.png";
-import "./project.css";
+import vegScan from "../assets/vegscan/vegscan.png";
+import honeyPot from "../assets/honeypot/Honey.png";
+import dictionary from "../assets/dictionary/dictionary.png";
+import gymPic from "../assets/gym/gym.png";
+import "../styles/Project.css";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
   faExpand,

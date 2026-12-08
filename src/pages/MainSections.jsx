@@ -1,13 +1,13 @@
 import React, { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
-import Home from "./home";
-import About from "./about";
-import Technologies from "./technologies";
-import Contact from "./contact";
-import Project from "./project";
-import Footer from "./footer";
-import Achievements from "./achievements";
+import Home from "./HomePage";
+import About from "./AboutPage";
+import Technologies from "./Technologies";
+import Contact from "./Contact";
+import Project from "./Project";
+import Footer from "../components/FooterPage";
+import Achievements from "./AchievementsPage";
 
 const MainSections = () => {
   const location = useLocation();

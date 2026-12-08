@@ -1,6 +1,6 @@
 import React from "react";
-import profilePic from "./profile.jpg";
-import "./about.css";
+import profilePic from "../profile.jpg";
+import "../styles/About.css";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faBookOpen, faPhone, faEnvelope, faLocationDot } from "@fortawesome/free-solid-svg-icons";
 
