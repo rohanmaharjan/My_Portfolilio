@@ -1,5 +1,5 @@
 import React from "react";
-import profilePic from "../profile.jpg";
+import profilePic from "../assets/profile/profile.jpg";
 import "../styles/About.css";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faBookOpen, faPhone, faEnvelope, faLocationDot } from "@fortawesome/free-solid-svg-icons";
@@ -42,8 +42,8 @@ const About = () => {
               <div className="profile-pic-wrap">
                 <img src={profilePic} alt="Rohan Maharjan" className="profile-pic" />
               </div>
-              <h3>Rohan Maharjan</h3>
-              <p className="profile-role">Software Engineer</p>
+              <h3>Er. Rohan Maharjan</h3>
+              <p className="profile-role">Computer Engineer</p>
 
               <ul className="personal-info">
                 <li><FontAwesomeIcon icon={faPhone} /> +977-9742875914</li>

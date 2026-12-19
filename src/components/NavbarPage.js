@@ -33,13 +33,13 @@ const Navbar = () => {
         {onHome ? (
           <a href="#home" className="navbar-brand" onClick={() => setMenuOpen(false)}>
             <span className="brand-mark">RM</span>
-            <span className="brand-name">Rohan Maharjan</span>
+            <span className="brand-name">Er. Rohan Maharjan</span>
           </a>
         ) : (
           <Link to="/" className="navbar-brand" onClick={() => setMenuOpen(false)}>
             <FontAwesomeIcon icon={faArrowLeft} className="brand-back-icon" />
             <span className="brand-mark">RM</span>
-            <span className="brand-name">Rohan Maharjan</span>
+            <span className="brand-name">Er. Rohan Maharjan</span>
           </Link>
         )}
 

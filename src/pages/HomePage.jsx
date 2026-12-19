@@ -6,7 +6,7 @@ import { faArrowDown, faFileLines } from "@fortawesome/free-solid-svg-icons";
 import { faGithub, faLinkedin, faInstagram } from "@fortawesome/free-brands-svg-icons";
 
 const Home = () => {
-  const name = "Rohan Maharjan";
+  const name = "Er. Rohan Maharjan";
 
   return (
     <header className="home-container" id="home">
